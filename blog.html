@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign News | Sarah Miller for Senate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Open+Sans:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .blog-card {
+            background: white;
+            border-radius: 50px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .blog-img {
+            height: 200px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .blog-content {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .blog-date {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-title {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .blog-excerpt {
+            flex-grow: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (max-width: 900px) {
+            .blog-card {
+                border-radius: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><a href="index.html">MILLER <span style="font-weight: 300;">FOR SENATE</span></a>
+                </div>
+                <button class="hamburger-btn" id="hamburger-btn" aria-label="Open navigation menu"
+                    aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="issues.html">Issues</a></li>
+                    <li><a href="blog.html" class="active" style="color: var(--secondary-color);">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="support.html" class="btn-donate">DONATE</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div style="background-color: #f0f4f8; padding: 60px 0;">
+        <div class="container">
+            <h1 class="section-title" style="margin-bottom: 10px;" data-animate="fade-up">Latest News</h1>
+            <p data-animate="fade-up" data-delay="100">Stay updated with the latest from the campaign trail.</p>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <div class="grid-3">
+                <!-- Post 1 -->
+                <div class="blog-card" data-animate="fade-up" data-delay="0">
+                    <div class="blog-img" style="background-image: url('Senate.png'); background-color: #002D62;"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">October 15, 2025</span>
+                        <h3 class="blog-title"><a href="#">Why I'm Running for Senate</a></h3>
+                        <p class="blog-excerpt">Today, I am proud to announce my candidacy. Our community needs a voice
+                            that listens, understands, and acts...</p>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="blog-card" data-animate="fade-up" data-delay="80">
+                    <div class="blog-img"
+                        style="background-image: url('support_campaign.png'); background-color: #00509D;"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">October 22, 2025</span>
+                        <h3 class="blog-title"><a href="#">Campaign Kick-Off Highlights</a></h3>
+                        <p class="blog-excerpt">What an incredible turnout at our kick-off event! Thank you to the
+                            hundreds of supporters who came out to share their vision...</p>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="blog-card" data-animate="fade-up" data-delay="160">
+                    <div class="blog-img" style="background-image: url('Community.png'); background-color: #5C6B7F;">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">November 5, 2025</span>
+                        <h3 class="blog-title"><a href="#">Community Priority Updates</a></h3>
+                        <p class="blog-excerpt">After visiting every county in the district, the message is clear: we
+                            need to focus on education and healthcare accessibility...</p>
+                    </div>
+                </div>
+
+                <!-- Post 4 -->
+                <div class="blog-card" data-animate="fade-up" data-delay="0">
+                    <div class="blog-img" style="background-image: url('Townhall.png'); background-color: #8fa1b3;">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">November 12, 2025</span>
+                        <h3 class="blog-title"><a href="#">Town Hall Schedule Announced</a></h3>
+                        <p class="blog-excerpt">Join us next week for a series of town halls. I want to hear directly
+                            from you about the challenges your family is facing...</p>
+                    </div>
+                </div>
+
+                <!-- Post 5 -->
+                <div class="blog-card" data-animate="fade-up" data-delay="80">
+                    <div class="blog-img" style="background-image: url('Volunteer.png'); background-color: #b3cde0;">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">November 20, 2025</span>
+                        <h3 class="blog-title"><a href="#">Volunteer Spotlight: Jane Doe</a></h3>
+                        <p class="blog-excerpt">Meet Jane, our dedicated volunteer coordinator who has knocked on over
+                            500 doors this month alone...</p>
+                    </div>
+                </div>
+
+                <!-- Post 6 -->
+                <div class="blog-card" data-animate="fade-up" data-delay="160">
+                    <div class="blog-img" style="background-image: url('Campaign.png'); background-color: #7D8CA3;">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">November 25, 2025</span>
+                        <h3 class="blog-title"><a href="#">Campaign Momentum Building</a></h3>
+                        <p class="blog-excerpt">Thanks to your support, we are seeing incredible momentum as we move
+                            closer
+                            to election day. Together, we are making history...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" style="flex: 2;">
+                    <h4>MILLER FOR SENATE</h4>
+                    <p>Paid for by the Committee to Elect Sarah Miller.</p>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="issues.html">Issues</a></li>
+                        <li><a href="blog.html">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>123 Campaign HQ, Suite 100</li>
+                        <li>Cityville, ST 12345</li>
+                        <li><a href="mailto:info@sarahmiller.com">info@sarahmiller.com</a></li>
+                        <li>(555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Sarah Miller for Senate. All Rights Reserved. | <a href="#">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scroll-animations.js"></script>
+</body>
+
+</html>

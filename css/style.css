@@ -1,0 +1,663 @@
+:root {
+    --primary-color: #002D62;
+    /* Royal Navy */
+    --secondary-color: #00509D;
+    /* Medium Blue */
+    --accent-color: #FFFFFF;
+    /* White */
+    --text-color: #333333;
+    --light-bg: #F5F7FA;
+    --dark-bg: #002D62;
+    --cta-color: #C62828;
+    /* Deep Red for contrast */
+    --font-heading: 'Merriweather', serif;
+    --font-body: 'Open Sans', sans-serif;
+    --container-width: 1200px;
+    --spacing-section: 80px;
+    --site-bg-color: #EBF5FB;
+    /* Subtle Blue Tint */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--site-bg-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Container */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: var(--accent-color);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-weight: 600;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+}
+
+.btn-donate {
+    background-color: var(--cta-color);
+    color: white !important;
+    padding: 0.6rem 1.5rem;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.btn-donate:hover {
+    background-color: #8E1C1C;
+}
+
+/* Hero Section */
+/* Hero Section */
+.hero {
+    height: 85vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 45, 98, 0.6);
+    z-index: 1;
+}
+
+/* Animated Background Image */
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../hero_background.png');
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    animation: hero-zoom 20s infinite alternate ease-in-out;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+@keyframes hero-zoom {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+.hero-title {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.hero-tagline {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.btn-hero {
+    display: inline-block;
+    background-color: var(--cta-color);
+    color: white;
+    padding: 1rem 2.5rem;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: 2px solid var(--cta-color);
+    transition: all 0.3s ease;
+}
+
+.btn-hero:hover {
+    background-color: transparent;
+    color: white;
+}
+
+/* Sections */
+section {
+    padding: var(--spacing-section) 0;
+}
+
+.section-bg-light {
+    background-color: var(--light-bg);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--cta-color);
+    margin: 15px auto 0;
+}
+
+/* Components */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.vision-card {
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    max-width: 350px;
+    margin: 0 auto;
+    /* To center it within the grid cell */
+}
+
+.btn-secondary {
+    display: inline-block;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.8rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* About Preview */
+.about-img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Issues Preview */
+.issue-icon {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-bg);
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-col h4 {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-col ul li a {
+    color: #e0e0e0;
+}
+
+.footer-col ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.social-links a {
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Form Styles */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    margin-bottom: 0;
+    flex: 1;
+}
+
+/* ================================================
+   SCROLL REVEAL ANIMATION SYSTEM
+   ================================================ */
+
+/* Default hidden state */
+.sr-hidden {
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+/* Animation variants — initial state */
+.sr-fade-up    { transform: translateY(50px); }
+.sr-fade-left  { transform: translateX(-60px); }
+.sr-fade-right { transform: translateX(60px); }
+.sr-fade-in    { transform: scale(0.96); }
+.sr-zoom-in    { transform: scale(0.85); }
+
+/* Visible (animated-in) state */
+.sr-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ================================================
+   MOBILE NAV — HAMBURGER
+   ================================================ */
+
+.hamburger-btn {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 42px;
+    height: 42px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 6px;
+    transition: background 0.2s;
+    z-index: 1100;
+}
+
+.hamburger-btn:hover {
+    background: rgba(0, 45, 98, 0.08);
+}
+
+.hamburger-btn .bar {
+    display: block;
+    width: 24px;
+    height: 2.5px;
+    background-color: var(--primary-color);
+    border-radius: 3px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    transform-origin: center;
+}
+
+/* Animate bars into X when active */
+.hamburger-btn.is-active .bar:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+.hamburger-btn.is-active .bar:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+.hamburger-btn.is-active .bar:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* ================================================
+   RESPONSIVE — MOBILE FIRST MEDIA QUERIES
+   ================================================ */
+
+/* Tablet and smaller */
+@media (max-width: 900px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vision-card {
+        max-width: 280px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    :root {
+        --spacing-section: 50px;
+    }
+
+    /* Hero */
+    .hero {
+        height: 90vh;
+        min-height: 480px;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+
+    .hero-tagline {
+        font-size: 1.1rem;
+    }
+
+    .hero-content {
+        padding: 0 15px;
+    }
+
+    /* Grids */
+    .grid-2,
+    .grid-3 {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Vision cards (circular) — make rectangular on mobile */
+    .vision-card {
+        border-radius: 12px;
+        aspect-ratio: auto;
+        padding: 2rem;
+        max-width: 100%;
+    }
+
+    /* Section title */
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    /* Navigation — hamburger */
+    .hamburger-btn {
+        display: flex;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        background: white;
+        border-top: 1px solid rgba(0, 45, 98, 0.1);
+        padding: 10px 0 16px;
+        margin-top: 0;
+        animation: navFadeIn 0.25s ease-out;
+    }
+
+    .nav-links.nav-open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px 20px;
+        font-size: 1rem;
+        border-radius: 0;
+    }
+
+    .nav-links a:hover {
+        background: var(--light-bg);
+    }
+
+    .btn-donate {
+        margin: 8px 20px;
+        display: inline-block;
+        text-align: center;
+    }
+
+    @keyframes navFadeIn {
+        from { opacity: 0; transform: translateY(-8px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* About image */
+    .about-img {
+        max-height: 350px;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .footer-col[style*="flex: 2"] {
+        flex: 1 !important;
+    }
+
+    /* Forms */
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    /* Blog cards */
+    .grid-3 .blog-card {
+        border-radius: 16px;
+    }
+
+    /* Contact form grid */
+    div[style*="grid-template-columns: 1fr 1fr"] {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Issues page — reset order so text and image stack naturally */
+    .issue-img-col[style*="order: 2"] {
+        order: 1 !important;
+    }
+
+    .issue-text-col[style*="order: 1"] {
+        order: 2 !important;
+    }
+
+    /* Hero buttons */
+    .btn-hero {
+        padding: 0.85rem 1.8rem;
+        font-size: 1rem;
+    }
+
+    /* Get involved button row */
+    div[style*="display: flex; justify-content: center"] {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 420px) {
+    .hero-title {
+        font-size: 1.75rem;
+    }
+
+    .hero-tagline {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+}
+
+/* Animations */
+.anim-leadership {
+    display: inline-block;
+    animation: slideRightLeft 1s ease-out forwards;
+}
+
+.anim-youcan {
+    display: inline-block;
+    animation: slideLeftRight 1s ease-out forwards;
+}
+
+@keyframes slideRightLeft {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideLeftRight {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

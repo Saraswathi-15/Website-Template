@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Us | Sarah Miller for Senate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Open+Sans:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .floating-img {
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .donate-btn-grid {
+                grid-template-columns: 1fr 1fr !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><a href="index.html">MILLER <span style="font-weight: 300;">FOR SENATE</span></a>
+                </div>
+                <button class="hamburger-btn" id="hamburger-btn" aria-label="Open navigation menu"
+                    aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="issues.html">Issues</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="support.html" class="btn-donate active">DONATE</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-bg-light">
+        <div class="container">
+            <div class="grid-2">
+                <div data-animate="fade-right">
+                    <h1 class="section-title" style="text-align: left;">Power Our Movement</h1>
+                    <p style="font-size: 1.2rem; margin-bottom: 20px;" data-animate="fade-up" data-delay="80">We don't
+                        take corporate money. This campaign is
+                        funded by people like you.</p>
+                    <p style="margin-bottom: 30px;" data-animate="fade-up" data-delay="160">Your contribution, no matter
+                        the size, helps us print flyers, host
+                        town halls, and get our message out to voters across the state. Join us in building a better
+                        future.</p>
+
+                    <h2 style="margin-top: 40px;" data-animate="fade-up" data-delay="240">Ways to Support</h2>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li style="margin-bottom: 10px;" data-animate="fade-up" data-delay="300">
+                            <i class="fas fa-check-circle"
+                                style="color: var(--secondary-color); margin-right: 10px;"></i>
+                            <strong>Donate:</strong> Chip in to fuel our campaign.
+                        </li>
+                        <li style="margin-bottom: 10px;" data-animate="fade-up" data-delay="380">
+                            <i class="fas fa-check-circle"
+                                style="color: var(--secondary-color); margin-right: 10px;"></i>
+                            <strong>Volunteer:</strong> Knock on doors or make phone calls.
+                        </li>
+                        <li style="margin-bottom: 10px;" data-animate="fade-up" data-delay="460">
+                            <i class="fas fa-check-circle"
+                                style="color: var(--secondary-color); margin-right: 10px;"></i>
+                            <strong>Host:</strong> Throw a house party to introduce Sarah to your neighbors.
+                        </li>
+                    </ul>
+                    <img src="support_campaign.png" alt="Happy campaign volunteers" class="floating-img"
+                        style="width: 100%; border-radius: 8px; margin-top: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);"
+                        data-animate="zoom-in" data-delay="200">
+                </div>
+
+                <div class="card" style="border-top: 5px solid var(--cta-color);" data-animate="fade-left"
+                    data-delay="100">
+                    <h2 style="text-align: center; margin-bottom: 20px;">Make a Contribution</h2>
+                    <form>
+                        <div class="donate-btn-grid"
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px;">
+                            <button type="button" class="btn-secondary"
+                                style="margin: 0; text-align: center;">$10</button>
+                            <button type="button" class="btn-secondary"
+                                style="margin: 0; text-align: center;">$25</button>
+                            <button type="button" class="btn-secondary"
+                                style="margin: 0; text-align: center;">$50</button>
+                            <button type="button" class="btn-secondary"
+                                style="margin: 0; text-align: center;">$100</button>
+                            <button type="button" class="btn-secondary"
+                                style="margin: 0; text-align: center;">$250</button>
+                            <button type="button" class="btn-secondary"
+                                style="margin: 0; text-align: center;">Other</button>
+                        </div>
+
+                        <label style="font-weight: 600;">Personal Information</label>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <input type="text" placeholder="First Name">
+                            <input type="text" placeholder="Last Name">
+                        </div>
+                        <input type="email" placeholder="Email Address">
+                        <input type="tel" placeholder="Phone Number">
+
+                        <label style="font-weight: 600;">Payment Details</label>
+                        <input type="text" placeholder="Card Number">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <input type="text" placeholder="MM/YY">
+                            <input type="text" placeholder="CVC">
+                        </div>
+
+                        <p style="font-size: 0.8rem; color: #777; margin-bottom: 20px;">By donating, you affirm that you
+                            are a U.S. citizen or permanent resident.</p>
+
+                        <button type="submit" class="btn-hero"
+                            style="width: 100%; border: none; cursor: pointer;">DONATE NOW</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" style="flex: 2;">
+                    <h4>MILLER FOR SENATE</h4>
+                    <p>Paid for by the Committee to Elect Sarah Miller.</p>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="issues.html">Issues</a></li>
+                        <li><a href="blog.html">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>123 Campaign HQ, Suite 100</li>
+                        <li>Cityville, ST 12345</li>
+                        <li><a href="mailto:info@sarahmiller.com">info@sarahmiller.com</a></li>
+                        <li>(555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Sarah Miller for Senate. All Rights Reserved. | <a href="#">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scroll-animations.js"></script>
+</body>
+
+</html>
